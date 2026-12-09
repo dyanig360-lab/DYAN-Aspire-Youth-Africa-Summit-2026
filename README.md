@@ -1,2 +1,2 @@
-# GolangTraining
-Training for Golang (go language)
+#Youth Summit 2026
+Nicon Luxury Hotel Garki Abuja
